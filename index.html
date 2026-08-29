@@ -680,14 +680,22 @@
 
   <div class="grp" id="seedbox">
     <div class="card" style="border-left:4px solid var(--gold)">
-      <h3>Teal 8, Black 3 &mdash; and the 1:00 decides Sunday</h3>
-      <p>Teal is <strong>1&ndash;0</strong> and top of the pool. Three teams, round robin, so the 1:00 against Orange settles the seed:</p>
-      <ul>
-        <li><strong>Win &rarr; Teal is Seed 1.</strong> 2&ndash;0 clinches it outright. Sunday is a bye to the final: <strong>arrive 10:45, one game at 12:00.</strong> Slow morning, unhurried checkout.</li>
-        <li><strong>Lose &rarr; Teal is 1&ndash;1</strong> and drops to Seed 2 or into a three-way tie on record. Sunday starts with the <strong>9:00 semifinal, arrive 8:30</strong> &mdash; and winning that means a second game at 12:00.</li>
-      </ul>
-      <p style="margin-top:.5rem">Either way you are not leaving Russellton before about 2:00. The difference is whether tomorrow starts at 8:30 or 10:45.</p>
-      <p style="color:var(--ink-faint);font-size:.8rem">Standings read from PG at 2:15 PM Saturday. Tap <em>Live standings</em> above for the current table.</p>
+      <h3>Be back at 10:45 tomorrow</h3>
+      <p style="font-size:1rem"><strong>Teal is Seed 1 and goes straight to the championship at 12:00 PM.</strong> Seed 1&rsquo;s posted arrival is <strong>10:45 AM</strong> &mdash; you skip the 8:30 call and the 9:00 semifinal entirely.</p>
+      <p>Pool play ended in a three-way tie at 1&ndash;1 and PG separated it on runs:</p>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>Seed</th><th>Team</th><th>W&ndash;L</th><th>RS</th><th>RA</th><th>Diff</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>Teal</td><td class="num">1&ndash;1</td><td class="num">15</td><td class="num">12</td><td class="num">+3</td></tr>
+            <tr><td>2</td><td>Black</td><td class="num">1&ndash;1</td><td class="num">17</td><td class="num">15</td><td class="num">+2</td></tr>
+            <tr><td>3</td><td>Orange</td><td class="num">1&ndash;1</td><td class="num">16</td><td class="num">21</td><td class="num">&minus;5</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:.6rem">Saturday: beat Black 8&ndash;3, lost to Orange 9&ndash;7. The one-run swing in run differential is what holds the top seed.</p>
+      <p><strong>Checkout is 11:00 and you need to be at the field at 10:45</strong>, so settle up and load the car before you leave &mdash; around 9:45. No late checkout needed after all.</p>
+      <p style="color:var(--ink-faint);font-size:.8rem">Seeds are from PG&rsquo;s standings table, read Saturday 4:20 PM. The bracket still shows &ldquo;Seed 1&rdquo; rather than team names, so glance at the board in the morning.</p>
     </div>
   </div>
 
@@ -696,7 +704,7 @@
       <b>Hotel cancellation deadline.</b> Free cancellation ends <b>5:59 PM Tue, Aug 25</b>. After that it&rsquo;s a $192.66 fee.
     </div>
     <div class="alert" data-until="2026-08-30">
-      <b>Sunday checkout is 11:00 AM. First games are 9:00 AM.</b> You&rsquo;ll be at a ballfield when the room is due &mdash; ask for a late checkout now, or load the car Saturday night. <a href="tel:+17242741064">Call the hotel</a>
+      <b>Sunday: check out by ~9:45, be at the field 10:45, first pitch 12:00.</b> Room is due at 11:00 and you&rsquo;ll already be gone, so no late checkout needed.
     </div>
     <div class="alert" data-until="2026-08-28">
       <b>Max is on Teal, #36.</b> PG confirmed showcase rules &mdash; so it&rsquo;s <b>gray or white pants, a belt, stirrups or coloured socks</b>. No colour specified. <a href="#event" data-jump="event">Detail &rarr;</a>
@@ -1502,7 +1510,7 @@
         <li>Car packed Wednesday night, not Thursday morning</li>
         <li>Max&rsquo;s bat and glove ride in the cabin, not buried in back</li>
         <li>The car cooler doubles as the field cooler</li>
-        <li><a href="tel:+17242741064">(724) 274-1064</a></li>
+        <li>Hotel conf <strong></strong> &middot; <a href="tel:+17242741064">(724) 274-1064</a></li>
       </ul>
     </div>
   </div>
@@ -1574,15 +1582,17 @@
                       s: 'Teal off \u2014 free until 12:30' },
       { m: 12*60+30, k: 'Teal back at the complex' },
       { m: 13*60,    k: 'Game 3 \u2014 Teal vs Orange', game: true, mine: true, id: 2,
-                      s: 'Field 2 \u00b7 decides Sunday' }
+                      result: 'FINAL \u00b7 Orange 9, Teal 7' }
     ]},
-    '2026-08-30': { label: 'Sunday \u2014 Bracket', items: [
-      { m: 8*60+30,  k: 'Teams arrive', s: 'Seed 1 arrives 10:45 instead' },
-      { m: 9*60,     k: 'Game 4 \u2014 Seed 3 vs Seed 2', game: true, s: 'Field 2' },
-      { m: 11*60,    k: 'Fastest Man competition' },
-      { m: 11*60+15, k: 'Hitting competition' },
-      { m: 12*60,    k: 'Game 5 \u2014 Championship', game: true,
-                      s: 'Field 2 \u00b7 no time limit' }
+    '2026-08-30': { label: 'Sunday \u2014 Championship', items: [
+      { m: 9*60+45,  k: 'Check out of the hotel', s: 'Room is due at 11:00 \u2014 do it before you go' },
+      { m: 10*60+30, k: 'Leave for the complex', s: '10\u201315 min' },
+      { m: 10*60+45, k: 'Teal arrives', s: 'Seed 1 arrival time', mine: true },
+      { m: 11*60,    k: 'Fastest Man competition', mine: true },
+      { m: 11*60+15, k: 'Hitting competition', mine: true },
+      { m: 12*60,    k: 'Championship \u2014 Teal vs Game 4 winner', game: true, mine: true,
+                      s: 'Field 2 \u00b7 no time limit on a final' },
+      { m: 14*60,    k: 'Done, awards, then home', s: '6\u20137 hrs \u00b7 home 9:30\u201310:30 PM' }
     ]}
   };
 
